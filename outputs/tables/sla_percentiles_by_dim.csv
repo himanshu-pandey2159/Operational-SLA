@@ -1,0 +1,17 @@
+category_name,region_name,orders,sla_threshold_min,mean_min,p50_min,p90_min,p99_min,breach_rate_pct,total_penalty_usd
+Fresh_Grocery,NA_East,15924,90.0,69.7,61.7,107.0,177.3,15.47,29556.0
+Electronics,NA_East,11196,240.0,165.2,149.8,232.1,438.2,8.85,24775.0
+Urgent_Pharmacy,NA_East,6828,60.0,50.7,41.9,86.7,161.1,17.85,21942.0
+Fresh_Grocery,EU_Central,6289,90.0,78.8,66.7,131.9,196.1,27.11,20460.0
+Electronics,NA_West,8982,240.0,162.0,145.6,231.2,429.7,9.02,20250.0
+Electronics,EU_Central,4552,240.0,175.4,158.3,251.0,449.1,12.3,14000.0
+Urgent_Pharmacy,EU_Central,2633,60.0,58.5,44.4,110.7,176.4,29.17,13824.0
+Fresh_Grocery,NA_West,12938,90.0,67.1,59.9,86.7,224.7,8.83,13716.0
+Urgent_Pharmacy,NA_West,5345,60.0,47.8,40.6,59.5,203.7,9.75,9378.0
+Electronics,APAC_South,3430,240.0,155.9,144.1,204.2,417.5,5.57,4775.0
+Fresh_Grocery,APAC_South,4740,90.0,60.0,58.6,78.0,98.8,2.83,1608.0
+Urgent_Pharmacy,APAC_South,2044,60.0,40.8,40.0,52.9,65.9,3.28,1206.0
+Apparel,NA_West,10850,360.0,189.0,180.1,258.4,377.0,1.31,1136.0
+Apparel,NA_East,13464,360.0,192.5,184.7,263.0,348.7,0.79,856.0
+Apparel,EU_Central,5404,360.0,198.8,190.3,273.3,357.3,0.91,392.0
+Apparel,APAC_South,3967,360.0,181.6,174.9,242.7,313.6,0.3,96.0

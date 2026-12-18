@@ -1,0 +1,5 @@
+category_key,category_name,sla_threshold_min,breach_penalty_usd
+1,Urgent_Pharmacy,60.0,18.0
+2,Fresh_Grocery,90.0,12.0
+3,Electronics,240.0,25.0
+4,Apparel,360.0,8.0

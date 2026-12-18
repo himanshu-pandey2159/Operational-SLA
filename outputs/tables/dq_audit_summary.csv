@@ -1,0 +1,15 @@
+metric,count
+raw_event_rows_ingested,494397
+timestamps_iso_z_parsed,306449
+timestamps_us_12h_normalized,79147
+timestamps_unix_epoch_normalized,59166
+timestamps_tz_offset_converted_utc,49635
+missing_hub_id_imputed,7430
+missing_carrier_id_imputed,5990
+duplicate_retry_events_removed,15330
+late_arriving_events_flagged_gt6h,5597
+raw_orders_total,120000
+orders_quarantined_missing_stage,933
+orders_quarantined_negative_duration,481
+clean_orders_loaded_to_star_schema,118586
+clean_stage_events_loaded,474344

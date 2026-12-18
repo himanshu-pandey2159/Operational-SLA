@@ -1,0 +1,13 @@
+hub_id,hub_name,region_name,peak_bucket,orders,avg_pack_min,p90_pack_min,avg_dispatch_min,p90_dispatch_min,avg_transit_min,p90_total_min,breach_rate_pct,total_penalty_usd
+HUB_NAE_02,Newark MegaHub,NA_East,Peak (17-20h),8078,87.3,134.6,21.6,40.0,65.2,275.6,44.9,55185.0
+HUB_EU_01,Frankfurt Hub,EU_Central,Peak (17-20h),5876,89.0,137.6,21.7,40.2,64.2,273.0,45.63,40859.0
+HUB_NAW_01,Oakland Hub,NA_West,Off-Peak,15676,28.6,45.7,30.6,55.3,64.2,221.2,7.7,20461.0
+HUB_NAE_02,Newark MegaHub,NA_East,Off-Peak,18118,28.9,45.9,21.4,40.1,63.7,205.4,2.97,10337.0
+HUB_NAW_01,Oakland Hub,NA_West,Peak (17-20h),6936,29.1,46.3,30.4,54.0,63.4,221.4,8.22,9683.0
+HUB_NAW_02,LA South Hub,NA_West,Off-Peak,10711,29.0,46.0,25.2,45.5,64.6,211.9,5.23,9516.0
+HUB_NAE_01,New York Metro,NA_East,Off-Peak,14677,29.1,46.6,21.2,39.1,63.9,203.6,2.88,7930.0
+HUB_EU_01,Frankfurt Hub,EU_Central,Off-Peak,13002,29.3,46.6,21.6,39.8,64.0,203.4,3.08,7817.0
+HUB_AP_01,Singapore Hub,APAC_South,Off-Peak,9771,28.8,46.5,21.5,40.2,64.5,205.2,2.74,5043.0
+HUB_NAW_02,LA South Hub,NA_West,Peak (17-20h),4792,28.9,45.9,25.5,45.7,64.3,212.0,5.82,4820.0
+HUB_NAE_01,New York Metro,NA_East,Peak (17-20h),6539,29.2,46.1,21.4,40.1,64.2,208.0,2.92,3677.0
+HUB_AP_01,Singapore Hub,APAC_South,Peak (17-20h),4410,28.8,45.8,21.0,38.4,63.8,202.8,3.08,2642.0

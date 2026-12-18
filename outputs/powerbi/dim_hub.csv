@@ -1,0 +1,7 @@
+hub_key,hub_id,region_key,hub_name,hourly_capacity
+1,HUB_AP_01,1,Singapore Hub,4000
+2,HUB_EU_01,2,Frankfurt Hub,4600
+3,HUB_NAE_01,3,New York Metro,4500
+4,HUB_NAE_02,3,Newark MegaHub,5200
+5,HUB_NAW_01,4,Oakland Hub,4800
+6,HUB_NAW_02,4,LA South Hub,4100
